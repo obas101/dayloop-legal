@@ -13,11 +13,15 @@
 </head>
 <body>
 <h1>Lookwell privacy policy</h1>
-<p>Effective date: November 27, 2026 Publisher: Tegribas Global Limited</p>
+<p>Effective date: November 28, 2026 Publisher: Tegribas Global Limited</p>
 <h2>Camera and face data</h2>
 <p>In a camera session, Lookwell uses the front camera (Apple's ARKit face tracking, or Apple's Vision framework) to read whether a face is visible, which way the head is turned and whether the eyes are closed. This happens on your iPhone, only while a camera session is running. Images, video and face measurements are not recorded, not stored and not sent to us or anyone else. Lookwell keeps only the session's focus score, the score of each round and the number of nudges. Face data is not used to identify you, for advertising or for any other purpose.</p>
+<h2>Scanning notes and quizzes</h2>
+<p>If you scan paper notes, the camera photographs the pages and your iPhone reads their text. The photos are not saved or sent. If you ask for a quiz, and after you agree, the text of your notes is sent to Lookwell's server (on Cloudflare) and to an AI service that writes the questions (Cloudflare Workers AI or Groq). Lookwell’s server does not store your notes. The finished quiz, which quotes them, is kept for about a day. Questions you report are kept for up to 90 days. Cloudflare and Groq handle what they receive under their own policies: <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a> and <a href="https://groq.com/privacy-policy">https://groq.com/privacy-policy</a></p>
+<h2>What is kept on Lookwell's server</h2>
+<p>There is no account. The app makes a random ID, and the server (on Cloudflare) keeps under it: your credit balance, a record of your purchases (product, store transaction number, price and any refund), a record of the credits you used or got back, and technical records of quiz requests (time, AI model, success or failure, size and cost, never your notes). To limit free credits, the server also keeps a scrambled (hashed) form of the IP address that created a new ID, with the date. It does not keep the address itself. We keep these records to run credits and purchases and to prevent abuse.</p>
 <h2>What is stored on your phone</h2>
-<p>Session history (topic, length, scores, nudges, tasks ticked off, time), your task list, your credit balance, your settings and whether you own Pro. Deleting the app deletes this data.</p>
+<p>Session history (topic, length, scores, nudges, tasks ticked off, time), your task list, your saved quizzes (which quote your notes) and the notes you are working on, your credit balance, your settings and whether you own Pro. Deleting the app deletes this data. The random ID is kept in your iPhone's Keychain, which can keep it after the app is deleted, so that your credits are still there if you install Lookwell again.</p>
 <h2>Lock Screen timer</h2>
 <p>While a session runs, your iPhone can show its countdown and topic on the Lock Screen and in the Dynamic Island, where anyone looking at your phone can see them. It is made on your iPhone, and you can turn it off in Lookwell.</p>
 <h2>Sharing</h2>
@@ -25,9 +29,11 @@
 <h2>Notifications</h2>
 <p>If you turn on reminders, Lookwell schedules them on your iPhone. They are not sent from a server, and you can turn them off in Lookwell or in the iPhone Settings app.</p>
 <h2>Purchases</h2>
-<p>Apple processes payments. Lookwell uses RevenueCat to check and restore purchases. RevenueCat receives a random app user ID and your purchase history for this app. See <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a>.</p>
+<p>Apple processes payments. Lookwell uses RevenueCat to check and restore purchases. RevenueCat receives the random ID and your purchase history for this app, and passes purchases and refunds to Lookwell's server. See <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></p>
 <h2>What Lookwell does not do</h2>
 <p>No account, no advertising, no tracking and no analytics.</p>
+<h2>Your choices</h2>
+<p>To ask about the information on our server, or to ask us to delete it, email us. Because there is no account, we may need details of a purchase to find your records, and we may not be able to find them without one.</p>
 <h2>Contact</h2>
 <p><a href="mailto:admin@tegribas.com">admin@tegribas.com</a></p>
 <footer>&copy; 2026 Tegribas Global Limited</footer>
